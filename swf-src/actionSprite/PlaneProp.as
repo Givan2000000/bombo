@@ -17,9 +17,10 @@ package actionSprite
       override internal function changeStage(param1:AbstractRobot) : void
       {
          super.changeStage(param1);
+         param1.throwFn = throwBomb;
          if(param1.vehicle == "")
          {
-            param1.hitMove.hitHandleArr = throwBomb;
+            param1.hitMove.hitHandleArr = param1.gloveHandle;
          }
          param1.propDelay = this;
          param1.footMcNum = 2;

@@ -4,6 +4,8 @@ Formato: mais recente primeiro. Mudanças de comportamento do jogo/app devem ser
 
 ## Luva vermelha: arremesso de bomba (branch `arremesso`)
 - Novo item (reusa a classe `PlaneProp`, ícone da luva tingido de vermelho): empurrar uma bomba com um bloco logo depois faz ela pular o bloco, ou a sequência de blocos, até a primeira casa livre.
+- As luvas branca e vermelha acumulam (arremessa se houver bloco, senão chuta).
+- Select + Start juntos fecham o app.
 - Compilado com FFDec; **ainda não testado em partida**.
 
 ## [Não lançado]

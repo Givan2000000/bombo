@@ -227,6 +227,8 @@ function frame(now){
     var bomb=B(g,0)||B(g,1)||B(g,2),edge=function(i){var v=B(g,i),e=v&&!pb[i];pb[i]=v;return e};
     var eBomb=false;{var v=bomb,e=v&&!pb.bomb;pb.bomb=v;eBomb=e}
     var eStart=edge(9),eSel=edge(8),eY=edge(3);
+    // Select + Start juntos: fecha o app
+    if(B(g,8)&&B(g,9)){window.close();return}
     if(pb.swallow&&!(B(g,0)||B(g,1)||B(g,2)||B(g,9)))pb.swallow=false;
     if(g.buttons&&B(g,9)&&!nav.on&&!pb.swallow){
       if(!pb.stT)pb.stT=now;

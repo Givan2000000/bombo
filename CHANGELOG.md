@@ -2,6 +2,10 @@
 
 Formato: mais recente primeiro. Mudanças de comportamento do jogo/app devem ser listadas aqui.
 
+## Luva vermelha: arremesso de bomba (branch `arremesso`)
+- Novo item (reusa a classe `PlaneProp`, ícone da luva tingido de vermelho): empurrar uma bomba com um bloco logo depois faz ela pular o bloco, ou a sequência de blocos, até a primeira casa livre.
+- Compilado com FFDec; **ainda não testado em partida**.
+
 ## [Não lançado]
 > Nota (2026-12-17): as branches citadas nas entradas abaixo (`title-focustest1`, `wip/title-focus`, `wip/pixel-grab`) foram unificadas na `main` e apagadas; o conteúdo de todas está na `main`.
 ### Adicionado

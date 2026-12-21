@@ -33,3 +33,6 @@ dev/headless/shots/
 dev/headless/node_modules/
 dev/headless/refs.json
 dev/headless/package*.json
+desktop/app/
+desktop/out/
+desktop/node_modules/

@@ -1,0 +1,17 @@
+{
+  "name": "bombit2",
+  "version": "1.0.5",
+  "description": "Bomb It 2 para Windows",
+  "author": "Givan2000000",
+  "main": "main.js",
+  "scripts": { "dist": "electron-builder --win portable --x64" },
+  "devDependencies": { "electron": "33.2.0", "electron-builder": "25.1.8" },
+  "build": {
+    "appId": "com.heroarena.bombit2",
+    "productName": "BombIt2",
+    "files": ["main.js", "app/**"],
+    "directories": { "output": "out" },
+    "win": { "signAndEditExecutable": false },
+    "portable": { "artifactName": "BombIt2.exe" }
+  }
+}

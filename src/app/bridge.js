@@ -343,7 +343,7 @@ function startRuffle(){
     setTimeout(function(){toast((PT?'A: bomba/clique · Analógico direito: cursor · Start: pausa · Select: 1P/2P/3P/4P':'A: bomb/click · Right stick: cursor · Start: pause · Select: 1P/2P/3P/4P'),7000)},1200);
     log('6) modo: leitura de pixels '+(NAV_ON?'LIGADA':'desligada')+' | qualidade '+CFG.q+' | render '+(window.RufflePlayer.config.preferredRenderer||'auto')+' | fps forçado '+(FPS>0?FPS:'não (SWF: '+P.metadata.frameRate+')'));
     requestAnimationFrame(frame);requestAnimationFrame(function(){log('7) primeiro quadro da ponte OK')});
-    startHeartbeat();
+    // painel de batimento/desempenho desativado
   });
   var su=window.__SWF_URL;window.__SWF_URL=null;
   fetch(su).then(function(r){return r.arrayBuffer()}).then(function(buf){su=null;
